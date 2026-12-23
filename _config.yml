@@ -1,1 +1,9 @@
 theme: jekyll-theme-cayman
+exclude:
+  - src
+  - "*.bat"
+  - README.md
+  - LICENSE
+  - github-pages-content-generator
+  - templates/template.html
+  - templates/template-index.html

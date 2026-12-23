@@ -2,6 +2,11 @@ document.addEventListener('DOMContentLoaded', function() {
     const selectedTags = new Set();
     const sidebar = document.getElementById('tags-sidebar');
     const container = document.querySelector('.container');
+
+    // На страницах без сайдбара тегов скрипт не нужен
+    if (!sidebar) {
+        return;
+    }
     
     // Обработчик изменения размера сайдбара
     sidebar.addEventListener('resize', function() {
