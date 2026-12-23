@@ -6,36 +6,68 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Изречения и цитаты Святых Отцов и Учителей Церкви">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="Цитаты Святых Отцов">
+    <meta property="og:title" content="***TITLE_PLACEHOLDER***">
+    <meta property="og:description" content="Изречения и цитаты Святых Отцов и Учителей Церкви">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="***TITLE_PLACEHOLDER***">
+    <meta name="twitter:description" content="Изречения и цитаты Святых Отцов и Учителей Церкви">
 
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css" rel="stylesheet"
           integrity="sha384-BmbxuPwQa2lc/FVzBcNJ7UAyJxM6wuqIj61tLrc4wSX0szH/Ev+nYRRuWlolflfl" crossorigin="anonymous">
     <link rel="shortcut icon" type="image/x-icon" href="favicon.png" />
-	<link rel="stylesheet" href="templates/styles/style.css">
+	<link rel="stylesheet" href="templates/styles/style.css?v=5">
 
     <title>***TITLE_PLACEHOLDER***</title>
     <meta http-equiv="Permissions-Policy" content="interest-cohort=()"/>
 </head>
 <body>
 
-<div class="container">
-    <p align="justify">
-        <a href="index.html">Изречения Отцов</a>&nbsp;
-        <a href="volya-Gospodnia.html">Воля Господня о нас</a>&nbsp;
-        <a href="novij-zavet-o-carstve-nebesnom.html">О Царстве Небесном</a>&nbsp;
-        <a href="skolko-let.html">Срок борьбы со страстями</a>&nbsp;
-    </p>
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Цитаты Святых Отцов</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Переключить навигацию">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Изречения Отцов</a></li>
+                <li class="nav-item"><a class="nav-link" href="volya-Gospodnia.html">Воля Господня о нас</a></li>
+                <li class="nav-item"><a class="nav-link" href="novij-zavet-o-carstve-nebesnom.html">О Царстве Небесном</a></li>
+                <li class="nav-item"><a class="nav-link" href="skolko-let.html">Срок борьбы со страстями</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="container page-content">
 ***CONTENT_PLACEHOLDER***
-	<hr/>
-	<p>
-        <small>
-            Страница создана по материалам из <a href="https://github.com/andrei-punko/st-fathers-citations">источника</a>
-        </small>
+</main>
+
+<footer class="container page-footer">
+    <hr/>
+    <p class="small text-muted mb-0">
+        Страница создана по материалам из <a href="https://github.com/andrei-punko/st-fathers-citations">источника</a>
     </p>
-</div>
+</footer>
 
 <!-- Scripts -->
 <script src="templates/js/tags.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const page = window.location.pathname.split('/').pop() || 'index.html';
+    document.querySelectorAll('.navbar .nav-link').forEach(function (link) {
+        if (link.getAttribute('href') === page) {
+            link.classList.add('active');
+        }
+    });
+});
+</script>
 
 <!-- Optional JavaScript; choose one of the two! -->
 
