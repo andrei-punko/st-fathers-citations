@@ -32,10 +32,10 @@ cd github-pages-content-generator
 - Modify files in [src folder](src) to change content
   - `[tag1,tag2]` sets tags for following paragraphs; prefix literal bracket text with `\[` (for example, `\[note]`)
 - Modify templates in [template folder](templates) (only) if you need to change view templates
-- Run [generate.bat](generate.bat). It will delete and regenerate *.html files
+- Run `generate.bat` on Windows or `./generate.sh` on Linux/macOS (and in CI). The scripts overwrite only the HTML pages generated from `src/*.txt`.
 - Use [index.html](index.html) locally or:
 - Commit changes to the repository to deploy them into the web.
   One minute after, when [GH workflow](https://github.com/andrei-punko/st-fathers-citations/actions) finished,
   updated site will be available by original [link](https://andrei-punko.github.io/st-fathers-citations)
 
-Instead of generate & commit steps, you could use [generate-n-commit-n-push.bat](generate-n-commit-n-push.bat) script
+[generate-n-commit-n-push.bat](generate-n-commit-n-push.bat) shows the diff summary and asks for confirmation before staging generated HTML files, committing, rebasing on `origin/master` and pushing.
