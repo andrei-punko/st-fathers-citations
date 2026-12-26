@@ -23,23 +23,8 @@ code {
     line-height: 1.4;
 }
 
-#reset-filter:focus {
-    border-color: #6c757d;
-    box-shadow: none;
-}
-
 /* Адаптивность для мобильных устройств */
 @media (max-width: 768px) {
-    #tags-sidebar {
-        width: 100%;
-        height: auto;
-        position: relative;
-        border-right: none;
-        border-bottom: 1px solid #dee2e6;
-        padding: 10px;
-        margin: 0;
-    }
-    
     .container {
         margin-left: 0;
         width: 100%;
@@ -47,35 +32,17 @@ code {
         max-width: 100%;
         overflow-x: auto;
     }
-    
-    .tag-link {
-        font-size: 0.8em;
-        padding: 3px 6px;
-    }
 }
 
 /* Очень маленькие экраны */
 @media (max-width: 480px) {
-    #tags-sidebar {
-        padding: 10px;
-    }
-    
     .container {
         padding: 10px;
-    }
-    
-    .tag-link {
-        font-size: 0.75em;
-        padding: 2px 4px;
     }
 }
 
 /* Промежуточные размеры экрана */
 @media (min-width: 769px) and (max-width: 1024px) {
-    #tags-sidebar {
-        padding: 10px;
-    }
-    
     .container {
         padding: 10px;
     }
