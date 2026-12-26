@@ -30,6 +30,7 @@ cd github-pages-content-generator
 ## Update instructions
 
 - Modify files in [src folder](src) to change content
+  - `[tag1,tag2]` sets tags for following paragraphs; prefix literal bracket text with `\[` (for example, `\[note]`)
 - Modify templates in [template folder](templates) (only) if you need to change view templates
 - Run [generate.bat](generate.bat). It will delete and regenerate *.html files
 - Use [index.html](index.html) locally or:
